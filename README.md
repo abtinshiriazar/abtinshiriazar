@@ -1,5 +1,3 @@
-Amir Abbas Shiri Azar
-
 <p align="center">
   <b>Computer Engineering Student</b><br/>
   Python • Game Development • Problem Solving
